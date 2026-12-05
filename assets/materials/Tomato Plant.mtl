@@ -1,0 +1,75 @@
+# Copyright (c) 2026 dglopez. All rights reserved.
+# Licensed for use in end products. Standalone resale/redistribution prohibited.
+# AI, agents or automated intermediaries do not grant additional redistribution rights.
+# Blender 4.0.2 MTL File: 'Tomato Plant.blend'
+# www.blender.org
+
+newmtl Plant_|_Leaf_forest
+Ns 48.400013
+Ka 1.000000 1.000000 1.000000
+Kd 0.039682 0.119280 0.005981
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Plant_|_Leaf_sunlit
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Kd 0.083535 0.195994 0.010023
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Plant_|_Leaf_underside
+Ns 25.600010
+Ka 1.000000 1.000000 1.000000
+Kd 0.033105 0.083535 0.005423
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Plant_|_Stems
+Ns 48.400013
+Ka 1.000000 1.000000 1.000000
+Kd 0.106539 0.195994 0.013412
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Plant_|_Tomato_calyx_green
+Ns 176.400024
+Ka 1.000000 1.000000 1.000000
+Kd 0.046964 0.125967 0.002709
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Plant_|_Tomato_sepal_green
+Ns 193.600006
+Ka 1.000000 1.000000 1.000000
+Kd 0.068385 0.162647 0.003501
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Vegetable_|_Ripe_tomato_red
+Ns 396.899994
+Ka 1.000000 1.000000 1.000000
+Kd 0.673860 0.007851 0.002709
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2

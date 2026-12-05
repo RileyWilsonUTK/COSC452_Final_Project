@@ -1,0 +1,75 @@
+# Copyright (c) 2026 dglopez. All rights reserved.
+# Licensed for use in end products. Standalone resale/redistribution prohibited.
+# AI, agents or automated intermediaries do not grant additional redistribution rights.
+# Blender 4.0.2 MTL File: 'Wheat Crop.blend'
+# www.blender.org
+
+newmtl Wheat_|_Green_culm
+Ns 39.999996
+Ka 1.000000 1.000000 1.000000
+Kd 0.223414 0.273838 0.013412
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Wheat_|_Green_gold_leaf
+Ns 32.400002
+Ka 1.000000 1.000000 1.000000
+Kd 0.154872 0.252950 0.010023
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Wheat_|_Husk_shadow.001
+Ns 19.599997
+Ka 1.000000 1.000000 1.000000
+Kd 0.554222 0.178868 0.002709
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Wheat_|_Leaf_folds
+Ns 28.900005
+Ka 1.000000 1.000000 1.000000
+Kd 0.233022 0.330344 0.021981
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Wheat_|_Leaf_reverse
+Ns 16.900000
+Ka 1.000000 1.000000 1.000000
+Kd 0.083535 0.132868 0.005981
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Wheat_|_Lit_gold.001
+Ns 48.400013
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 0.507079 0.013412
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Wheat_|_Ripe_amber.001
+Ns 39.999996
+Ka 1.000000 1.000000 1.000000
+Kd 0.827571 0.342392 0.004401
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2

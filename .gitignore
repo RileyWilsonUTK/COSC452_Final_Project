@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+dist/
+*.spec
+saves/
+log.txt

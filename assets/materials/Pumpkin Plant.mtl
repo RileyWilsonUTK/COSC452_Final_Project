@@ -1,0 +1,85 @@
+# Copyright (c) 2026 dglopez. All rights reserved.
+# Licensed for use in end products. Standalone resale/redistribution prohibited.
+# AI, agents or automated intermediaries do not grant additional redistribution rights.
+# Blender 4.0.2 MTL File: 'Pumpkin Plant.blend'
+# www.blender.org
+
+newmtl Leaf_|_Pumpkin_broad_blade
+Ns 136.900009
+Ka 1.000000 1.000000 1.000000
+Kd 0.187317 0.393123 0.018478
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Leaf_|_Pumpkin_new_blade
+Ns 152.099991
+Ka 1.000000 1.000000 1.000000
+Kd 0.223414 0.433880 0.024515
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Plant_|_Pumpkin_fresh_tendril
+Ns 144.399994
+Ka 1.000000 1.000000 1.000000
+Kd 0.187317 0.330344 0.015325
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Pumpkin_|_Deep_orange
+Ns 280.899994
+Ka 1.000000 1.000000 1.000000
+Kd 0.577580 0.088656 0.004025
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Pumpkin_|_Golden_orange
+Ns 313.600006
+Ka 1.000000 1.000000 1.000000
+Kd 0.930111 0.313989 0.014444
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Pumpkin_|_Tangerine
+Ns 324.899994
+Ka 1.000000 1.000000 1.000000
+Kd 0.846873 0.191202 0.007499
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Pumpkin_|_Warm_orange
+Ns 313.600006
+Ka 1.000000 1.000000 1.000000
+Kd 0.814847 0.141263 0.004391
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Stem_|_Olive_green
+Ns 52.900009
+Ka 1.000000 1.000000 1.000000
+Kd 0.124772 0.205079 0.014444
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2

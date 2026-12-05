@@ -1,0 +1,5 @@
+moderngl>=3.0
+moderngl-window>=2.4
+numpy>=1.24
+imgui-bundle>=1.93
+pyinstaller>=6.0

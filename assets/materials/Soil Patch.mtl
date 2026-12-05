@@ -1,0 +1,55 @@
+# Copyright (c) 2026 dglopez. All rights reserved.
+# Licensed for use in end products. Standalone resale/redistribution prohibited.
+# AI, agents or automated intermediaries do not grant additional redistribution rights.
+# Blender 4.0.2 MTL File: 'Soil Patch.blend'
+# www.blender.org
+
+newmtl Soil_|_Cut_edge
+Ns 3.600000
+Ka 1.000000 1.000000 1.000000
+Kd 0.073239 0.022724 0.007851
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Soil_|_Dark_sheltered_furrow
+Ns 36.099998
+Ka 1.000000 1.000000 1.000000
+Kd 0.066030 0.021252 0.007323
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Soil_|_Lighter_dry_clods
+Ns 3.600000
+Ka 1.000000 1.000000 1.000000
+Kd 0.129391 0.046964 0.018478
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Soil_|_Moist_brown_facets
+Ns 90.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.086233 0.029780 0.011310
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Soil_|_Worked_brown_earth
+Ns 8.099996
+Ka 1.000000 1.000000 1.000000
+Kd 0.100482 0.034684 0.012510
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2

@@ -1,0 +1,65 @@
+# Copyright (c) 2026 dglopez. All rights reserved.
+# Licensed for use in end products. Standalone resale/redistribution prohibited.
+# AI, agents or automated intermediaries do not grant additional redistribution rights.
+# Blender 4.0.2 MTL File: 'Carrot Plant.blend'
+# www.blender.org
+
+newmtl Carrot_|_Fresh_green
+Ns 48.400013
+Ka 1.000000 1.000000 1.000000
+Kd 0.112805 0.318547 0.005423
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Carrot_|_Leaf_reverse
+Ns 19.599997
+Ka 1.000000 1.000000 1.000000
+Kd 0.054972 0.154872 0.003501
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Carrot_|_Light_folds
+Ns 39.999996
+Ka 1.000000 1.000000 1.000000
+Kd 0.187317 0.420033 0.009264
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Carrot_|_Mature_green
+Ns 44.099991
+Ka 1.000000 1.000000 1.000000
+Kd 0.078288 0.214041 0.004401
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Carrot_|_Rib_and_petiole
+Ns 39.999996
+Ka 1.000000 1.000000 1.000000
+Kd 0.154872 0.330344 0.006571
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Vegetable_|_Carrot_orange
+Ns 202.500000
+Ka 1.000000 1.000000 1.000000
+Kd 0.748414 0.063724 0.001935
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2

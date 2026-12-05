@@ -1,0 +1,85 @@
+# Copyright (c) 2026 dglopez. All rights reserved.
+# Licensed for use in end products. Standalone resale/redistribution prohibited.
+# AI, agents or automated intermediaries do not grant additional redistribution rights.
+# Blender 4.0.2 MTL File: 'Corn Stalk.blend'
+# www.blender.org
+
+newmtl Corn_|_Pale_yellow_kernels
+Ns 270.399994
+Ka 1.000000 1.000000 1.000000
+Kd 1.000000 0.554222 0.007851
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Corn_|_Pollen_tassel
+Ns 22.499992
+Ka 1.000000 1.000000 1.000000
+Kd 0.420033 0.178868 0.017389
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Corn_|_Ripe_golden_kernels
+Ns 280.899994
+Ka 1.000000 1.000000 1.000000
+Kd 0.955105 0.433880 0.002709
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Corn_|_Warm_kernels
+Ns 250.000000
+Ka 1.000000 1.000000 1.000000
+Kd 0.868899 0.318547 0.001548
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Plant_|_Leaf_forest
+Ns 48.400013
+Ka 1.000000 1.000000 1.000000
+Kd 0.039682 0.119280 0.005981
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Plant_|_Leaf_sunlit
+Ns 57.600006
+Ka 1.000000 1.000000 1.000000
+Kd 0.083535 0.195994 0.010023
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Plant_|_Leaf_underside
+Ns 25.600010
+Ka 1.000000 1.000000 1.000000
+Kd 0.033105 0.083535 0.005423
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
+
+newmtl Plant_|_Stems
+Ns 48.400013
+Ka 1.000000 1.000000 1.000000
+Kd 0.106539 0.195994 0.013412
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.450000
+d 1.000000
+illum 2
